@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-autopep8:python3-autopep8:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools",
+      "python3-toml",
+      "python3-xml"
+    ],
+    "Requires": [
+      "python3",
+      "python3-pycodestyle",
+      "python3-toml",
+      "python3-tools"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/autopep8@2.3.1",
+    "purl_rpm": "pkg:rpm/python3-autopep8@2.3.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "autopep8",
+      "version": "2.3.1"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "54e0948937f49137a93ddaa96ce5a1b56113ca19266cdb750b713e1a75d112cd",
+  "metadata_format": 2,
+  "package_dir": "python3-autopep8",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-autopep8.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "autopep8-2.3.1.tar.gz",
+        "gost12": "a70f0fcfc093afe153aebf455e2154e47b4fc4e981af21627dbb142e3b8def80",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "autopep8-2.3.1.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/6c/52/65556a5f917a4b273fd1b705f98687a6bd721dbc45966f0f6687e90a18b0/autopep8-2.3.1.tar.gz",
+        "sha256": "8d6c87eba648fdcfc83e29b788910b8643171c395d9c4bcf115ece035b9c9dda",
+        "size": 92064,
+        "token": "https://files.pythonhosted.org/packages/6c/52/65556a5f917a4b273fd1b705f98687a6bd721dbc45966f0f6687e90a18b0/autopep8-2.3.1.tar.gz",
+        "wanted": "autopep8-2.3.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.3.1-1",
+    "gost12": "9dabd50b760b3adfa18f2fcb54bc8ce7d7e48f8a0e03c02a2c706ef4ada00bf8",
+    "license": "MIT",
+    "name_tag": "python3-autopep8",
+    "preprocessed_sha256": "ba61a463d409dd2e3dcc7d0d5d20832b11eea9644a5dcc2ee97c2d8cdeb58fc7",
+    "release": "1",
+    "sha256": "3721f3c6a3f95bf504e8d694c797e97b5676789394096f822d44affa1c499943",
+    "summary": "A tool that automatically formats Python code to conform to the PEP 8 style guide",
+    "url": "https://pypi.python.org/pypi/autopep8",
+    "version": "2.3.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.python.org"
+    ]
+  }
+}

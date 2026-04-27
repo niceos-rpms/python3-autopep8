@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "autopep8-2.3.1.tar.gz",
+      "gost12": "a70f0fcfc093afe153aebf455e2154e47b4fc4e981af21627dbb142e3b8def80",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "autopep8-2.3.1.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/6c/52/65556a5f917a4b273fd1b705f98687a6bd721dbc45966f0f6687e90a18b0/autopep8-2.3.1.tar.gz",
+      "sha256": "8d6c87eba648fdcfc83e29b788910b8643171c395d9c4bcf115ece035b9c9dda",
+      "size": 92064,
+      "token": "https://files.pythonhosted.org/packages/6c/52/65556a5f917a4b273fd1b705f98687a6bd721dbc45966f0f6687e90a18b0/autopep8-2.3.1.tar.gz",
+      "wanted": "autopep8-2.3.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-autopep8",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.3.1-1",
+    "name": "python3-autopep8",
+    "release": "1",
+    "version": "2.3.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-autopep8.spec",
+    "gost12": "9dabd50b760b3adfa18f2fcb54bc8ce7d7e48f8a0e03c02a2c706ef4ada00bf8",
+    "preprocessed_sha256": "ba61a463d409dd2e3dcc7d0d5d20832b11eea9644a5dcc2ee97c2d8cdeb58fc7",
+    "sha256": "3721f3c6a3f95bf504e8d694c797e97b5676789394096f822d44affa1c499943"
+  }
+}

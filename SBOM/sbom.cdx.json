@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/autopep8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-autopep8",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-autopep8"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.3.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3721f3c6a3f95bf504e8d694c797e97b5676789394096f822d44affa1c499943"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "54e0948937f49137a93ddaa96ce5a1b56113ca19266cdb750b713e1a75d112cd"
+        }
+      ],
+      "purl": "pkg:rpm/python3-autopep8@2.3.1-1",
+      "type": "library",
+      "version": "2.3.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8d6c87eba648fdcfc83e29b788910b8643171c395d9c4bcf115ece035b9c9dda"
+        }
+      ],
+      "name": "autopep8-2.3.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/6c/52/65556a5f917a4b273fd1b705f98687a6bd721dbc45966f0f6687e90a18b0/autopep8-2.3.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "autopep8-2.3.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "autopep8",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-autopep8"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-autopep8"
+        }
+      ],
+      "purl": "pkg:pypi/autopep8@2.3.1",
+      "type": "library",
+      "version": "2.3.1"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.python.org/pypi/autopep8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-autopep8",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-autopep8"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.3.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3721f3c6a3f95bf504e8d694c797e97b5676789394096f822d44affa1c499943"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "54e0948937f49137a93ddaa96ce5a1b56113ca19266cdb750b713e1a75d112cd"
+        }
+      ],
+      "purl": "pkg:rpm/python3-autopep8@2.3.1-1",
+      "type": "library",
+      "version": "2.3.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
